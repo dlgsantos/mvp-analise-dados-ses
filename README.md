@@ -1,1 +1,23 @@
-MVP Análise e Preparação de Dados
+# MVP — Análise de Dados e Boas Práticas (PUC-Rio)
+
+**Saída líquida em planos VGBL e PGBL: análise exploratória e preparação dos dados do SES/SUSEP para classificação mensal por empresa**
+
+Aluno: Danilo Leandro Gomes dos Santos
+
+## Conteúdo
+
+| Caminho | Descrição |
+|---|---|
+| `MVP_Analise_Dados_SES.ipynb` | Notebook do MVP (relatório, código, resultados e decisões) |
+| `dados/` | Seis CSVs originais da Base de Dados do SES (SUSEP), sem alteração |
+
+## Como executar
+
+Abra o notebook no Google Colab e execute todas as células em ordem:
+https://colab.research.google.com/github/dlgsantos/mvp-analise-dados-ses/blob/main/MVP_Analise_Dados_SES.ipynb
+
+Os dados são lidos pelo endereço *raw* deste repositório; não é necessário fazer upload de arquivos nem usar credenciais.
+
+## Fonte dos dados
+
+SUSEP — Sistema de Estatísticas da SUSEP (SES), Base de Dados do SES (`BaseCompleta.zip`), versão gerada em 14/12/2026, com dados até 10/2026: https://www2.susep.gov.br/menuestatistica/ses/principal.aspx. Dados públicos, usados para fins acadêmicos com indicação da fonte.
