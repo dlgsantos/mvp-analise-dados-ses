@@ -1,6 +1,6 @@
 # MVP — Análise de Dados e Boas Práticas (PUC-Rio)
 
-**Saída líquida em planos VGBL e PGBL: análise exploratória e preparação dos dados do SES/SUSEP para classificação mensal por empresa**
+Saída líquida em planos VGBL e PGBL: análise exploratória e preparação dos dados do SES/SUSEP para classificação mensal por empresa
 
 Aluno: Danilo Leandro Gomes dos Santos
 
@@ -9,7 +9,11 @@ Aluno: Danilo Leandro Gomes dos Santos
 | Caminho | Descrição |
 |---|---|
 | `MVP_Analise_Dados_SES.ipynb` | Notebook do MVP (relatório, código, resultados e decisões) |
-| `dados/` | Seis CSVs originais da Base de Dados do SES (SUSEP), sem alteração |
+| `dados/` | Quatro CSVs originais da Base de Dados do SES (SUSEP), sem alteração: `Ses_Contrib_Benef.csv`, `Ses_vgbl_resgates.csv`, `ses_pgbl_resgates.csv` e `Ses_cias.csv` |
+
+## Dependências
+
+Python 3 com pandas, NumPy, Matplotlib, seaborn e scikit-learn, todos já disponíveis no Google Colab. As versões usadas aparecem na seção 3 do notebook.
 
 ## Como executar
 
