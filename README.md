@@ -18,7 +18,7 @@ Python 3 com pandas, NumPy, Matplotlib, seaborn e scikit-learn, todos já dispon
 ## Como executar
 
 Abra o notebook no Google Colab e execute todas as células em ordem:
-https://colab.research.google.com/github/dlgsantos/mvp-analise-dados-ses/blob/main/MVP_Analise_Dados_SES.ipynb
+[https://colab.research.google.com/github/dlgsantos/mvp-analise-dados-ses/blob/main/MVP_Analise_Dados_SES.ipynb](https://colab.research.google.com/drive/1JTLxDToV9NATc4EHci6efHXgu0bho-1q?usp=sharing)
 
 Os dados são lidos pelo endereço *raw* deste repositório; não é necessário fazer upload de arquivos nem usar credenciais.
 
