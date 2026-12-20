@@ -15,7 +15,7 @@ O objetivo deste MVP é entender como a saída líquida (resgates superiores às
 
 ## Como executar
 
-Abra o [notebook no Google Colab](https://colab.research.google.com/github/dlgsantos/mvp-analise-dados-ses/blob/main/MVP_Analise_Dados_SES.ipynb) e execute as células em ordem. O notebook usa Python 3, pandas, NumPy, Matplotlib, seaborn e scikit-learn. As versões utilizadas estão registradas na seção 3.
+Abra o [notebook no Google Colab](https://colab.research.google.com/drive/1XjuXRABpzhLLaqD6zgLpFJZerWBu9oKi?usp=sharing) e execute as células em ordem. O notebook usa Python 3, pandas, NumPy, Matplotlib, seaborn e scikit-learn. As versões utilizadas estão registradas na seção 3.
 
 Os dados são carregados diretamente deste repositório e sua integridade é verificada antes da leitura. Não é necessário fazer upload dos CSVs ou utilizar credenciais.
 
